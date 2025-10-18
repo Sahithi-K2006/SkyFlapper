@@ -10,9 +10,9 @@ import { useToast } from '@/hooks/use-toast';
 // Game constants
 const GRAVITY = 0.4;
 const FLAP_STRENGTH = -7;
-const PIPE_SPEED = 2.5;
+const PIPE_SPEED = 3.0;
 const PIPE_WIDTH = 60;
-const INITIAL_PIPE_GAP = 220;
+const INITIAL_PIPE_GAP = 280;
 const PIPE_SPAWN_INTERVAL = 1.2 * 1000; // in seconds
 
 type BirdType = { x: number; y: number; width: number; height: number; velocity: number; rotation: number; };
